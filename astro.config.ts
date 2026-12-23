@@ -70,12 +70,12 @@ export default defineConfig({
               autogenerate: { directory: "services/browsing" },
             },
             {
-              label: "WebOS",
-              autogenerate: { directory: "services/webos" },
-            },
-            {
               label: "Unblocked Games",
               autogenerate: { directory: "services/unblocked-games" },
+            },
+            {
+              label: "WebOS",
+              autogenerate: { directory: "services/webos" },
             },
           ],
         },
